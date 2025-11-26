@@ -1,0 +1,8 @@
+
+# ide config
+.vscode
+
+# virtual envs
+.conda/
+.env/
+.venv/
